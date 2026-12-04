@@ -1,5 +1,7 @@
 package com.example.weatherlynajiproject.data.model
 
+import androidx.annotation.DrawableRes
+
 data class Weather(
     val cityName : String,
     val currentTemperature: Int,
@@ -8,5 +10,6 @@ data class Weather(
     val minTemperature: Int,
     val humidity: Int,
     val windSpeed: Int,
-    val visibility: Int
+    val visibility: Int,
+    @DrawableRes val statusIcon: Int
 )

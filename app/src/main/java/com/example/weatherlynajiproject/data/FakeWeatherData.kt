@@ -14,7 +14,8 @@ object FakeWeatherData {
             minTemperature = 12,
             humidity = 35,
             windSpeed = 14,
-            visibility = 10
+            visibility = 10,
+            statusIcon = R.drawable.sunny
         ),
         Weather(
             cityName = "Tabriz",
@@ -24,7 +25,8 @@ object FakeWeatherData {
             minTemperature = 3,
             humidity = 65,
             windSpeed = 20,
-            visibility = 7
+            visibility = 7,
+            statusIcon = R.drawable.rainy
         )
         ,
         Weather(
@@ -35,7 +37,8 @@ object FakeWeatherData {
             minTemperature = 10,
             humidity = 85,
             windSpeed = 12,
-            visibility = 5
+            visibility = 5,
+            statusIcon = R.drawable.foggy
         )
         ,
         Weather(
@@ -46,7 +49,8 @@ object FakeWeatherData {
             minTemperature = 14,
             humidity = 25,
             windSpeed = 9,
-            visibility = 12
+            visibility = 12,
+            statusIcon = R.drawable.cloud
         )
         ,
         Weather(
@@ -57,7 +61,8 @@ object FakeWeatherData {
             minTemperature = 23,
             humidity = 40,
             windSpeed = 16,
-            visibility = 8
+            visibility = 8,
+            statusIcon = R.drawable.partly_cloudy_day
         ),
         Weather(
             cityName = "Shiraz",
@@ -67,7 +72,8 @@ object FakeWeatherData {
             minTemperature = 15,
             humidity = 70,
             windSpeed = 11,
-            visibility = 4
+            visibility = 4,
+            statusIcon = R.drawable.sunny
         )
     )
     val fakeForecast = listOf(
