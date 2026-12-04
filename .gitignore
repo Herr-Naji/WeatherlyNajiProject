@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+
+# Build outputs
+**/build/
+
+# Local configuration
+/local.properties
+
+# Android Studio
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# IntelliJ
+*.iml
+
+# macOS
+.DS_Store
+
+# Android build
+/captures/
+.externalNativeBuild/
+.cxx/
